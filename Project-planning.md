@@ -1,3 +1,9 @@
+# About the project
+
+The page is for a organization that help non-profit groups to communicate with their members with the intention to create activities that contributes to the groups long term goals.
+
+This is achived though giving them a website for planing, carrying through and following up on groupspecific activities.
+
 # Design
 
 ## Colours
